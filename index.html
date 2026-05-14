@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+         integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+     integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">    
+
+
+</head> 
+  <body>
+          <div class="container">
+            <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <form action="" id="stdForm">
+                            <div class="form-group">
+                                <label for="fname">First name</label>
+                                <input type="text" id="fname" class="form-control">
+                               
+                                <label for="lname">last name</label>
+                                <input type="text" id="lname" class="form-control">
+                               
+                                <label for="email">Emaial</label>
+                                <input type="text" id="email" class="form-control">
+                               
+                                <label for="contact">Contact</label>
+                                <input type="text" id="contact" class="form-control">
+                               
+                            </div>
+                           <button class="btn btn-block btn-outline-primary" id="addStd">Add Student</button>
+                           <button id="updateStd"  type="button"
+                           class="btn btn-block btn-outline-primary d-none">Update Student</button>
+                           
+                        </form>
+                    </div>
+                </div>
+            </div>
+                
+            <div class="col-md-8">
+                <div class="card">
+                    <div class="card-body">
+                   <table class="table table-bordered">
+                     <thead > 
+                        <tr>
+                            <th>Sr.no</th>
+                            <th>Full nanme</th>
+                            <th>Email</th>
+                            <th>Contact</th>
+                            <th>Edit</th>
+                            <th>remove</th>
+                        </tr>
+                     </thead>
+                          <tbody id="stdContainer"
+                          >
+                        <!-- <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr> -->
+                    </tbody>
+                   </table>
+
+                    </div>
+                </div>
+            </div>
+
+            </div>
+          </div> 
+
+
+     <script src="./assets/js/app.js"></script>
+  </body>
+</html>
